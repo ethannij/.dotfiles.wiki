@@ -14,10 +14,11 @@ picom-ibhagwan-git (https://aur.archlinux.org/picom-ibhagwan-git.git)
 polybar  
 rofi  
 zsh  
-ohmyzsh  
-powerlevel10k  
+oh-my-zsh   
 stow
 feh
+wget
+git
 
 ## Using my dots
 **Upon installing the programs above, it's time to apply my dotfiles!**
@@ -52,5 +53,12 @@ There are a few files you will need to configure in order to effectively use my 
 * Set and change the modules how you like. They are set to the scripts folder provided.
 
 That's about it. You should be able to use my dots without issue. If you want to customize further:
-## OhMyZsh
-__
+## oh-my-zsh
+**Download oh-my-zsh**
+* `sh -c "$(wget https://raw.github.com/robbyrussell/oh-my-zsh/master/tools/install.sh -O -)"`
+
+**Get your plugins**
+* `git clone https://github.com/zsh-users/zsh-syntax-highlighting.git ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-syntax-highlighting`
+* `git clone https://github.com/zsh-users/zsh-autosuggestions ${ZSH_CUSTOM:-~/.oh-my-zsh/custom}/plugins/zsh-autosuggestions`
+
+My dots include zsh, so the plugins should already be included.
